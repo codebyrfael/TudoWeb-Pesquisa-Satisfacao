@@ -1,0 +1,27 @@
+# pesquisa_satisfacao.py
+excelente_count = 0
+ruim_count = 0
+num_entrevistados = 10
+
+for i in range(1, num_entrevistados + 1):
+    print(f"\nEntrevistado {i}")
+    nome = input("Digite seu nome: ")
+    idade = input("Digite sua idade: ")
+    print("Avalie nosso atendimento:")
+    print("1 - EXCELENTE")
+    print("2 - BOM")
+    print("3 - RUIM")
+    while True:
+        opiniao = input("Digite o número correspondente à sua opinião: ")
+        if opiniao in ['1','2','3']:
+            break
+        else:
+            print("Opção inválida! Digite 1, 2 ou 3.")
+    if opiniao == '1':
+        excelente_count += 1
+    elif opiniao == '3':
+        ruim_count += 1
+
+print("\n=== Resultado da Pesquisa ===")
+print(f"Quantidade de respostas 'EXCELENTE': {excelente_count}")
+print(f"Quantidade de respostas 'RUIM': {ruim_count}")
